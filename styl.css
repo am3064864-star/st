@@ -1,0 +1,148 @@
+body{
+    max-width: 2000px;
+    margin: auto;
+    background-color: rgb(23 23 23);
+}
+
+.card{
+    text-align: center;
+    color: #d8d6d6;
+}
+.buttom button{
+margin: 10px;
+border: 0px;
+border-radius: 10px;
+background-color: rgb(45, 45, 45);
+color: #d8d6d6;
+padding-left:20px;
+padding-right:20px;
+}
+.all{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+    justify-content: center;
+}
+.all div{
+    max-width: 250px;
+    flex-grow: 1;
+}
+.box{
+    background-color: rgb(50, 48, 48);
+    background-size: contain;
+    border-radius: 10px;
+    border: 0px;
+    box-sizing: border-box;
+
+   
+}
+.img1{
+    max-height: 30px;
+    border-radius: 20px;
+    padding:5px;
+}
+.foolter{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.foolter h4{
+color:#d8d6d6;
+}
+.foolter p{
+    color: #949292;
+    padding: 0px;
+    margin: 0px;
+    font-size: 0.80rem;
+}
+p{
+    color: #d8d6d6;
+    padding: 10px;
+    margin: 0px;
+}
+i{
+ color: yellow;
+ padding: 10px;
+}
+.sing{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    justify-content: center;
+}
+.on-sing{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    color: #d8d6d6;
+}
+.in-sing span{
+    padding: 10px;
+    border-radius: 20px;
+    border: 0px;
+    background-color: rgb(45, 45, 45);
+    color: #d8d6d6;
+}
+.in-sing h1{
+    color: #d8d6d6;
+}
+.in-sing button{
+    border: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(45, 45, 45);
+    color: #d8d6d6;
+    display: flex;
+    align-items: center;
+}
+.test{
+    text-align: center;
+    max-width: 2000px;
+    background: linear-gradient(to top, rgb(9, 62, 105), #191919);
+}
+.test h1{
+    color: #d8d6d6;
+}
+.test span{
+    color: #d8d6d6;
+}
+.img2{
+    max-width: 30px;
+    max-height: 15px;
+    border-radius: 30px;
+    margin-left: -10px;
+}
+.box-on{
+    border: 0px;
+    background-color: rgb(21, 119, 189);
+    border-radius: 8px;
+    padding: 8px;
+    margin: 6px;
+}
+.box-in{
+    border: 0px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 8px;
+}
+.buttom h1{
+    margin: 10px;
+}
+.on-sing a{
+    background-color: rgb(45, 45, 45);
+    color: #ffffff;
+    margin: 0px;
+    padding: 8px 170px 8px 20px;
+    border-radius: 10px;
+    border: 0px;
+    text-decoration: none;
+
+}
+
+.svgc p{
+    padding: 0px;
+}
